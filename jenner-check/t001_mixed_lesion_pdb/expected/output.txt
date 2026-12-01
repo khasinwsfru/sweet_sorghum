@@ -1,0 +1,213 @@
+                                                   The Jenner System               10:07 Tuesday, December 1, 2026     1
+
+                                                  The Mixed Procedure
+                                                   Model Information               
+
+                                     Data Set                        WORK.SWEET_PDB
+                                     Dependent Variable                      lesion
+                                     Covariance Structure       Variance Components
+                                     Estimation Method                         REML
+                                     Residual Variance Method               Profile
+                                     Fixed Effects SE Method          Kenward-Roger
+                                     Degrees of Freedom Method        Kenward-Roger
+
+                                                Class Level Information        
+
+                                         Class       Levels  Values            
+                                         --------  --------  ------------------
+                                         assay            4  1 2 3 4           
+                                         rep              4  1 2 3 4           
+                                         line             3  Colman M81-E Tx430
+                                         trt              1  PDB               
+                                         time             3  Day_0 Day_13 Day_3
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         3
+                                            Columns in X                 32
+                                            Columns in Z                 20
+                                            Subjects                      1
+                                            Max Obs per Subject          27
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            27
+                                       Number of Observations Used            27
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                 
+
+                                  Iteration  Evaluations  -2 Res Log Like   Criterion
+                                  ---------  -----------  ---------------  ----------
+                                          0            1     175.56333661            
+                                          1            1     174.22938014  0.16691507
+                                          2            4     173.20096810  0.00808353
+                                          3            1     172.72610916  0.00089514
+                                          4            1     172.65052275  0.00000079
+                                          5            1     172.65045491  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates
+
+                                             Cov Parm    Estimate
+                                             ----------  --------
+                                             assay       716.5520
+                                             rep(assay)    0.0000
+                                             Residual    364.1407
+
+                                                     Fit Statistics          
+
+                                           Statistic                    Value
+                                           ------------------------  --------
+                                           -2 Res Log Likelihood     172.6505
+                                           AIC (Smaller is Better)   176.6505
+                                           AICC (Smaller is Better)  177.4505
+                                           BIC (Smaller is Better)   175.4230
+
+                                             Type 3 Tests of Fixed Effects            
+
+                                 Effect           Num DF    Den DF   F Value    Pr > F
+                                 -------------  --------  --------  --------  --------
+                                 line                  2      16.4      3.55    0.0526
+                                 trt                   0      18.0         .         .
+                                 time                  2      15.3      9.83    0.0018
+                                 line*trt              0      18.0         .         .
+                                 line*time             4      14.9      2.75    0.0676
+                                 trt*time              0      18.0         .         .
+                                 line*trt*time         0      18.0         .         .
+                                                   The Jenner System               10:07 Tuesday, December 1, 2026     2
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  Resid
+
+                                                        Moments
+
+                            N                          27    Sum Weights                 27
+                            Mean               -1.513E-15    Sum Observations    -4.086E-14
+                            Std Deviation      14.6995916    Variance            216.077993
+                            Skewness           -0.2604072    Kurtosis            4.53718125
+                            Uncorrected SS     5618.02781    Corrected SS        5618.02781
+                            Coeff Variation    -9.7143E17    Std Error Mean      2.82893772
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     -0.00000     Std Deviation           14.69959
+                                 Median    1.69824     Variance               216.07799
+                                 Mode      8.72469     Range                   86.52640
+                                                       Interquartile Range     13.58369
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  -535E-18    Pr > |t|    1.0000
+                                    Sign           M       4.5    Pr >= |M|   0.1221
+                                    Signed Rank    S        29    Pr >= |S|   0.4962
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.860917    Pr < W       0.0019
+                              Kolmogorov-Smirnov    D     0.192771    Pr > D       0.0107
+                              Cramer-von Mises      W-Sq  0.235450    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  1.411128    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level        Quantile
+                                                ----------  ---------
+                                                100% Max     43.26320
+                                                99%          43.26320
+                                                95%          10.87003
+                                                90%           9.58665
+                                                75% Q3        7.45372
+                                                50% Median    1.69824
+                                                25% Q1       -6.12997
+                                                10%         -17.12111
+                                                5%          -26.17407
+                                                1%          -43.26320
+                                                0% Min      -43.26320
+
+                                                 Extreme Observations          
+
+                                              Lowest              Highest
+                                            Value       Obs     Value       Obs
+                                        ---------  --------  --------  --------
+                                        -43.26320        18   8.72469        19
+                                        -26.17407         9   8.72469        20
+                                        -17.12111        10   9.58665        21
+                                         -9.37111        13  10.87003         1
+                                         -9.37003        23  43.26320        15
+
+                                                   The Jenner System               10:07 Tuesday, December 1, 2026     3
+
+
+    Obs    assay     pot     rep    line      trt    time      bloom    lesion    brix    exert    peduncle    head
+
+      1      1      90005     1     M81-E     PDB    Day_13     282        24     17.7      1.6      42.2      30.9
+      2      1      90017     2     M81-E     PDB    Day_3      280         2     16.5      2.9      40.9      28.5
+      3      1      90021     3     M81-E     PDB    Day_13     282         7     17.8     -3.9      36.2      31.4
+      4      1      90025     3     M81-E     PDB    Day_0      280         2     14.5     -1.2      39.9      32.0
+      5      1      90033     4     M81-E     PDB    Day_0      280         2     15.5      5.8      46.8      30.4
+      6      1      90053     2     Colman    PDB    Day_3      294         2      9.9     23.9      60.6      20.6
+      7      1      90057     3     Colman    PDB    Day_13     295         9     14.8     10.2      53.8      18.6
+      8      1      90065     4     Colman    PDB    Day_3      294         2     10.2     19.1      56.2      20.5
+      9      1      90105     4     Tx430     PDB    Day_3      283         2     15.6     12.1      54.6      26.7
+     10      2      90205     1     M81-E     PDB    Day_0       98         2      8.2       .       23.7      24.5
+     11      2      90241     1     Colman    PDB    Day_0       78         2      8.9     19.9      53.2      23.0
+     12      2      90249     2     Colman    PDB    Day_0       72         2      9.0     11.0      46.0      23.1
+     13      2      90257     3     Colman    PDB    Day_3       79        13     10.5      8.8      39.3      19.4
+     14      2      90265     4     Colman    PDB    Day_13      81        28     11.0     16.2      47.4      21.0
+     15      2      90273     1     Tx430     PDB    Day_13     102       150     11.5      1.5      34.9      26.5
+     16      2      90277     1     Tx430     PDB    Day_0       97         2      6.9      0.3      31.0      24.9
+     17      3      90309     1     Tx430     PDB    Day_3      114         2     12.5      6.2      41.0      26.3
+     18      3      90321     2     Tx430     PDB    Day_13     114         4     13.1     12.5      48.0      27.7
+     19      3      90333     3     Tx430     PDB    Day_3      114         2     14.0     10.0      44.0      24.5
+     20      3      90341     4     Tx430     PDB    Day_3      111         2     11.3     14.5      45.8      22.5
+     21      4      90353     1     M81-E     PDB    Day_3        .        20     12.2      8.1      50.6      34.4
+     22      4      90361     2     M81-E     PDB    Day_3        .         4     11.8      5.9      47.0      32.7
+     23      4      90365     3     M81-E     PDB    Day_13       .         9     10.0      2.0      41.1      30.6
+     24      4      90369     3     M81-E     PDB    Day_0        .         2     12.5      7.6        .       31.4
+     25      4      90373     4     M81-E     PDB    Day_13       .        23      9.2     11.3      53.9      31.3
+     26      4      90385     1     Colman    PDB    Day_3        .         4      7.2      0.8      39.3      25.8
+     27      4      90389     1     Colman    PDB    Day_13       .        14      5.0      9.8      47.0      24.2
+
+                                              StdErr
+    Obs    inocdate    harvest      Pred       Pred        DF      Alpha      Lower      Upper         Resid
+
+      1       289        302       13.130    10.9110    14.9866     0.05    -10.1280     36.388    10.870029576
+      2       289        292        5.173    13.0837    15.1334     0.05    -22.6926     33.039    -3.173293899
+      3       289        302       13.130    10.9110    14.9866     0.05    -10.1280     36.388    -6.129970425
+      4       289        289       -5.454    10.6678    14.9209     0.05    -28.2021     17.295     7.453723756
+      5       289        289       -5.454    10.6678    14.9209     0.05    -28.2021     17.295     7.453723756
+      6       296        299       -2.204    10.6678    14.9209     0.05    -24.9521     20.545     4.203723756
+      7       296        309        7.062    12.7222    15.0591     0.05    -20.0457     34.169    1.9382983413
+      8       296        296       -2.204    10.6678    14.9209     0.05    -24.9521     20.545     4.203723756
+      9       289        292       28.174    17.1145    17.9675     0.05     -7.7868     64.135    -26.17407271
+     10        96         96       19.121    13.6070    16.3879     0.05     -9.6691     47.911    -17.12111212
+     11        96         96        2.000    13.4933    14.3807     0.05    -26.8686     30.869    1.065814E-14
+     12        96         96        2.000    13.4933    14.3807     0.05    -26.8686     30.869    1.065814E-14
+     13        96         99       22.371    13.6070    16.3879     0.05     -6.4191     51.161    -9.371112117
+     14        96        109       31.637    14.0447    15.9356     0.05      1.8534     61.420    -3.636537532
+     15       116        130      106.737    16.7711    16.5124     0.05     71.2730    142.201    43.263200255
+     16        96         96        2.000    19.0825    14.3807     0.05    -38.8264     42.826    1.421085E-14
+     17       116        119       -6.725    10.6520    15.6075     0.05    -29.3522     15.903    8.7246909045
+     18       116        130       47.263    16.7711    16.5124     0.05     11.7994     82.727    -43.26320025
+     19       116        119       -6.725    10.6520    15.6075     0.05    -29.3522     15.903    8.7246909045
+     20       116        119       -6.725    10.6520    15.6075     0.05    -29.3522     15.903    8.7246909045
+     21       295        298       10.413    11.5685    14.6170     0.05    -14.3008     35.127    9.5866469497
+     22       295        298       10.413    11.5685    14.6170     0.05    -14.3008     35.127     -6.41335305
+     23       295        308       18.370    10.9110    14.9866     0.05     -4.8880     41.628    -9.370029576
+     24       295        295       -0.214    12.3117    15.6580     0.05    -26.3598     25.932    2.2136646051
+     25       295        308       18.370    10.9110    14.9866     0.05     -4.8880     41.628    4.6299704245
+     26       320        323        3.036    12.3117    15.6580     0.05    -23.1098     29.182    0.9636646051
+     27       320        333       12.302    13.2239    15.4521     0.05    -15.8126     40.416    1.6982391904
+

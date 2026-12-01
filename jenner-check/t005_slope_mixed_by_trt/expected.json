@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-01T10:08:14.660941Z",
+  "_captured_run_id": "r_8b7cb570c9e848aa88b2a593af1b1a7e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.SWEET2 has 81 observations and 14 variables.",
+    "NOTE: The data set WORK.SWEET3 has 79 observations and 14 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

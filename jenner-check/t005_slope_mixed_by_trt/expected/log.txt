@@ -1,0 +1,106 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          Data sweet2; input assay pot rep line$ trt$ time$ bloom lesion brix exert peduncle head inocdate harvest; cards;
+86         ;
+87         run;
+NOTE: DATA WORK.SWEET2
+
+NOTE: Processing inline DATALINES (81 lines)
+
+NOTE: The data set WORK.SWEET2 has 81 observations and 14 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+88
+89         data sweet3; set sweet2; if pot=90009 then delete; if pot=90285 then delete; run;
+NOTE: DATA WORK.SWEET3
+
+
+NOTE: There were 81 observations read from the data set WORK.SWEET2.
+NOTE: The data set WORK.SWEET3 has 79 observations and 14 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+90
+91         data sweet3_ed; set sweet3; if pot='90273' then delete; if pot='90411' then delete; run;
+NOTE: DATA WORK.SWEET3_ED
+
+NOTE: Character values have been converted to numeric values at the places given by: (Line):(Column).
+      91:36   91:64
+
+NOTE: There were 79 observations read from the data set WORK.SWEET3.
+NOTE: The data set WORK.SWEET3_ED has 78 observations and 14 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+92         data Ft3; set Sweet3_ed; where trt='H03-11-9'; if time='Day_0' then dpi=0; if time='Day_3' then dpi=3; if time='Day_13' then dpi=13; run;
+NOTE: DATA WORK.FT3
+
+
+NOTE: There were 28 observations read from the data set WORK.SWEET3_ED.
+      WHERE trt='H03-11-9';
+NOTE: The data set WORK.FT3 has 28 observations and 15 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+93         data Mp3; set Sweet3_ed; where trt='Mp01-001'; if time='Day_0' then dpi=0; if time='Day_3' then dpi=3; if time='Day_13' then dpi=13; run;
+NOTE: DATA WORK.MP3
+
+
+NOTE: There were 24 observations read from the data set WORK.SWEET3_ED.
+      WHERE trt='Mp01-001';
+NOTE: The data set WORK.MP3 has 24 observations and 15 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+94         data PDB3; set Sweet3_ed; where trt='PDB'; if time='Day_0' then dpi=0; if time='Day_3' then dpi=3; if time='Day_13' then dpi=13; run;
+NOTE: DATA WORK.PDB3
+
+
+NOTE: There were 26 observations read from the data set WORK.SWEET3_ED.
+      WHERE trt='PDB';
+NOTE: The data set WORK.PDB3 has 26 observations and 15 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+95         proc mixed data=Ft3;
+96         	class assay rep line;
+97         	model lesion=line dpi line*dpi/noint solution cl ddfm=kr;
+98         	random assay rep(assay);
+99         	estimate 'Colman Slope' dpi 1 line*dpi 1 0 0;
+100        	estimate 'M81-E Slope' dpi 1 line*dpi 0 1 0;
+101        	estimate 'Tx430 Slope' dpi 1 line*dpi 0 0 1;
+102        	contrast 'Slope: Colman vs. M81-E' line*dpi 1 -1 0;
+103        	contrast 'Slope: Colman vs. Tx430' line*dpi 1 0 -1;
+104        	contrast 'Slope: M81-E vs. Tx430' line*dpi 0 1 -1;
+105        	title 'Sweet Sorghum 3 Regression Analysis - F. thap. Trt';
+106        run;
+NOTE: PROC MIXED data=WORK.FT3
+
+NOTE: Estimated G matrix is not positive definite.
+NOTE: ODS plot written: ./ods_output/mixed_residuals_vs_predicted.svg
+NOTE: ODS plot written: ./ods_output/mixed_residual_histogram_panel.svg
+NOTE: ODS plot written: ./ods_output/mixed_residuals_vs_obs_order.svg
+NOTE: ODS plot written: ./ods_output/mixed_qq_plot.svg
+NOTE: PROC MIXED ODS Graphics generated.
+107        proc mixed data=PDB3;
+108        	class assay rep line;
+109        	model lesion=line dpi line*dpi/noint solution cl ddfm=kr;
+110        	random assay rep(assay);
+111        	estimate 'Colman Slope' dpi 1 line*dpi 1 0 0;
+112        	estimate 'M81-E Slope' dpi 1 line*dpi 0 1 0;
+113        	estimate 'Tx430 Slope' dpi 1 line*dpi 0 0 1;
+114        	contrast 'Slope: Colman vs. M81-E' line*dpi 1 -1 0;
+115        	contrast 'Slope: Colman vs. Tx430' line*dpi 1 0 -1;
+116        	contrast 'Slope: M81-E vs. Tx430' line*dpi 0 1 -1;
+117        	title 'Sweet Sorghum 3 Regression Analysis - PDB Trt';
+118        run;
+NOTE: PROC MIXED data=WORK.PDB3
+
+NOTE: ODS plot written: ./ods_output/mixed_residuals_vs_predicted1.svg
+NOTE: ODS plot written: ./ods_output/mixed_residual_histogram_panel1.svg
+NOTE: ODS plot written: ./ods_output/mixed_residuals_vs_obs_order1.svg
+NOTE: ODS plot written: ./ods_output/mixed_qq_plot1.svg
+NOTE: PROC MIXED ODS Graphics generated.

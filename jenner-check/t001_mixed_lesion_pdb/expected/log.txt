@@ -1,0 +1,65 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          Data sweet2; input assay pot rep line$ trt$ time$ bloom lesion brix exert peduncle head inocdate harvest; cards;
+86         ;
+87         run;
+NOTE: DATA WORK.SWEET2
+
+NOTE: Processing inline DATALINES (81 lines)
+
+NOTE: The data set WORK.SWEET2 has 81 observations and 14 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+88
+89         data sweet3; set sweet2; if pot=90009 then delete; if pot=90285 then delete; run;
+NOTE: DATA WORK.SWEET3
+
+
+NOTE: There were 81 observations read from the data set WORK.SWEET2.
+NOTE: The data set WORK.SWEET3 has 79 observations and 14 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+90
+91         data sweet_pdb; set sweet3; where trt="PDB"; run;
+NOTE: DATA WORK.SWEET_PDB
+
+
+NOTE: There were 27 observations read from the data set WORK.SWEET3.
+      WHERE trt='PDB';
+NOTE: The data set WORK.SWEET_PDB has 27 observations and 14 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+92
+93         proc mixed data=sweet_pdb;
+94         	class assay rep line trt time;
+95         	model lesion=line|trt|time/ddfm=kr outp=outlesion;
+96         	random assay rep(assay);
+97         run;
+NOTE: PROC MIXED data=WORK.SWEET_PDB
+
+NOTE: Estimated G matrix is not positive definite.
+NOTE: ODS plot written: ./ods_output/mixed_residuals_vs_predicted.svg
+NOTE: ODS plot written: ./ods_output/mixed_residual_histogram_panel.svg
+NOTE: ODS plot written: ./ods_output/mixed_residuals_vs_obs_order.svg
+NOTE: ODS plot written: ./ods_output/mixed_qq_plot.svg
+NOTE: PROC MIXED ODS Graphics generated.
+NOTE: OUTP= dataset 'WORK.OUTLESION' created with 27 observations.
+98         proc univariate data=outlesion normal plot;
+99         	var resid;
+100        run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_plots_resid.svg
+101        proc print data=outlesion; run;
+NOTE: PROC PRINT data=WORK.OUTLESION
+
+NOTE: PROC PRINT completed: 27 observations printed, 21 variables
+
+NOTE: There were 27 observations read from the data set WORK.OUTLESION.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

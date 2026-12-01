@@ -1,0 +1,79 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          Data sweet2; input assay pot rep line$ trt$ time$ bloom lesion brix exert peduncle head inocdate harvest; cards;
+86         ;
+87         run;
+NOTE: DATA WORK.SWEET2
+
+NOTE: Processing inline DATALINES (81 lines)
+
+NOTE: The data set WORK.SWEET2 has 81 observations and 14 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+88
+89         data sweet3; set sweet2; if pot=90009 then delete; if pot=90285 then delete; run;
+NOTE: DATA WORK.SWEET3
+
+
+NOTE: There were 81 observations read from the data set WORK.SWEET2.
+NOTE: The data set WORK.SWEET3 has 79 observations and 14 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+90
+91         data sweet3_ed; set sweet3; if pot='90273' then delete; if pot='90411' then delete; run;
+NOTE: DATA WORK.SWEET3_ED
+
+NOTE: Character values have been converted to numeric values at the places given by: (Line):(Column).
+      91:36   91:64
+
+NOTE: There were 79 observations read from the data set WORK.SWEET3.
+NOTE: The data set WORK.SWEET3_ED has 78 observations and 14 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+92         proc GLM data=sweet3_ed;
+93         	class rep line trt time;
+94         	model lesion brix=line;
+95         	Means line/hovtest;
+96         	Title 'HoV Test: line';
+97         run;
+98         proc GLM data=sweet3_ed;
+NOTE: PROC GLM data=WORK.SWEET3_ED
+
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+99         	class rep line trt time;
+100        	model lesion brix=trt;
+101        	Means trt/hovtest;
+102        	Title 'HoV Test: trt';
+103        run;
+104        proc GLM data=sweet3_ed;
+NOTE: PROC GLM data=WORK.SWEET3_ED
+
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+105        	class rep line trt time;
+106        	model lesion brix=time;
+107        	Means time/hovtest;
+108        	Title 'HoV Test: time';
+109        run;
+NOTE: PROC GLM data=WORK.SWEET3_ED
+
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: ODS plot written: ./ods_output/glm_boxplot.svg
+NOTE: ODS plot written: ./ods_output/glm_boxplot1.svg
+NOTE: ODS plot written: ./ods_output/glm_boxplot2.svg
+NOTE: ODS plot written: ./ods_output/glm_boxplot3.svg
+NOTE: ODS plot written: ./ods_output/glm_boxplot4.svg
+NOTE: ODS plot written: ./ods_output/glm_boxplot5.svg
+NOTE: ODS plot written: ./ods_output/glm_boxplot6.svg
+NOTE: ODS plot written: ./ods_output/glm_boxplot7.svg
+NOTE: ODS plot written: ./ods_output/glm_boxplot8.svg
+NOTE: ODS plot written: ./ods_output/glm_boxplot9.svg
+NOTE: ODS plot written: ./ods_output/glm_boxplot10.svg
+NOTE: ODS plot written: ./ods_output/glm_boxplot11.svg
