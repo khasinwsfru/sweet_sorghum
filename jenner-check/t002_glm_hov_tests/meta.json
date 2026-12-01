@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_glm_hov_tests",
+  "source_file": "lesion_brix.sas",
+  "source_blob_sha": "bfee51c9c3790d3010b5e253b42441eb1fc0dd6f",
+  "source_commit": "33d6c8a5d59896b163980273dff6a0040ee5cc7a",
+  "notes": "Homogeneity-of-variance GLM checks for line, trt and time (lines 355-376); data step sampled to every 4th of 324 inline rows (81) to fit the 100-row cap; analysis statements unchanged."
+}

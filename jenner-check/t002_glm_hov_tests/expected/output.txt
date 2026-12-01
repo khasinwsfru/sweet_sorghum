@@ -1,0 +1,270 @@
+                                                     HoV Test: line                10:08 Tuesday, December 1, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information         
+
+                                       Class       Levels  Values               
+                                       --------  --------  ---------------------
+                                       rep              4  1 2 3 4              
+                                       line             3  Colman M81-E Tx430   
+                                       trt              3  H03-11-9 Mp01-001 PDB
+                                       time             3  Day_0 Day_13 Day_3   
+
+                                         Number of Observations Read        78
+                                         Number of Observations Used        76
+
+                               Dependent Variables With Equivalent Missing Value Patterns
+
+                                Pattern       Obs  Dependent Variables
+                               --------  --------  -------------------
+                                      1        76  lesion             
+                                      2        75  brix               
+
+                                                   The GLM Procedure
+                                               Dependent Variable: lesion                        
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   2       7642.3438    3821.1719      2.01    0.1408
+                       Error                  73     138515.0641    1897.4666                    
+                       Corrected Total        75     146157.4079                                 
+
+                                       R-Square  Coeff Var  Root MSE  lesion Mean
+                                       --------  ---------  --------  -----------
+                                       0.052288   152.0695  43.55992     28.64474
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            line             2  7642.343792  3821.171896      2.01    0.1408
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            line             2  7642.343792  3821.171896      2.01    0.1408
+
+                                                   The GLM Procedure
+                                                Dependent Variable: brix                         
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   2     358.6186158  179.3093079     21.52    <.0001
+                       Error                  72     599.9752508    8.3329896                    
+                       Corrected Total        74     958.5938667                                 
+
+                                        R-Square  Coeff Var  Root MSE  brix Mean
+                                        --------  ---------  --------  ---------
+                                        0.374109   23.82807  2.886692   12.11467
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            line             2  358.6186158  179.3093079     21.52    <.0001
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            line             2  358.6186158  179.3093079     21.52    <.0001
+
+                                                  Parameter Estimates                      
+
+                             Parameter         Estimate  Standard Error   t Value  Pr > |t|
+                             -----------  -------------  --------------  --------  --------
+                             Intercept    13.16521739 B      0.60191685     21.87    <.0001
+                             line Colman  -4.00367893 B      0.82631925     -4.85    <.0001
+                             line M81-E    0.97324415 B      0.82631925      1.18    0.2428
+                             line Tx430    0.00000000 B               .         .         .
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+                                                 Means for Effect: line        
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         Colman    26.07692  34.47657        26
+                                         M81-E     41.65385  62.12950        26
+                                         Tx430     17.33333  23.12286        24
+
+                                       Levene's Test for Homogeneity of Variance
+
+                                       Statistic    Pr > F
+                                       ---------  --------
+                                          1.6239    0.2042
+
+                                                     HoV Test: trt                 10:08 Tuesday, December 1, 2026     2
+
+                                                   The GLM Procedure
+                                                Class Level Information         
+
+                                       Class       Levels  Values               
+                                       --------  --------  ---------------------
+                                       rep              4  1 2 3 4              
+                                       line             3  Colman M81-E Tx430   
+                                       trt              3  H03-11-9 Mp01-001 PDB
+                                       time             3  Day_0 Day_13 Day_3   
+
+                                         Number of Observations Read        78
+                                         Number of Observations Used        76
+
+                               Dependent Variables With Equivalent Missing Value Patterns
+
+                                Pattern       Obs  Dependent Variables
+                               --------  --------  -------------------
+                                      1        76  lesion             
+                                      2        75  brix               
+
+                                                   The GLM Procedure
+                                               Dependent Variable: lesion                        
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   2      21751.6335   10875.8168      6.38    0.0028
+                       Error                  73     124405.7744    1704.1887                    
+                       Corrected Total        75     146157.4079                                 
+
+                                       R-Square  Coeff Var  Root MSE  lesion Mean
+                                       --------  ---------  --------  -----------
+                                       0.148823   144.1166  41.28182     28.64474
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            trt              2  21751.63352  10875.81676      6.38    0.0028
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            trt              2  21751.63352  10875.81676      6.38    0.0028
+
+                                                   The GLM Procedure
+                                                Dependent Variable: brix                         
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   2      11.9781476    5.9890738      0.46    0.6359
+                       Error                  72     946.6157191   13.1474405                    
+                       Corrected Total        74     958.5938667                                 
+
+                                        R-Square  Coeff Var  Root MSE  brix Mean
+                                        --------  ---------  --------  ---------
+                                        0.012496   29.93017  3.625940   12.11467
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            trt              2  11.97814760   5.98907380      0.46    0.6359
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            trt              2  11.97814760   5.98907380      0.46    0.6359
+
+                                                  Parameter Estimates                      
+
+                            Parameter          Estimate  Standard Error   t Value  Pr > |t|
+                            ------------  -------------  --------------  --------  --------
+                            Intercept     11.76153846 B      0.71110533     16.54    <.0001
+                            trt H03-11-9   0.18461538 B      1.00565480      0.18    0.8549
+                            trt Mp01-001   0.94280936 B      1.03792998      0.91    0.3667
+                            trt PDB        0.00000000 B               .         .         .
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+                                                 Means for Effect: trt         
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         H03-11-9  47.59259  62.57135        27
+                                         Mp01-001  30.65217  30.88631        23
+                                         PDB        7.19231   8.05987        26
+
+                                       Levene's Test for Homogeneity of Variance
+
+                                       Statistic    Pr > F
+                                       ---------  --------
+                                          2.5364    0.0861
+
+                                                     HoV Test: time                10:08 Tuesday, December 1, 2026     3
+
+                                                   The GLM Procedure
+                                                Class Level Information         
+
+                                       Class       Levels  Values               
+                                       --------  --------  ---------------------
+                                       rep              4  1 2 3 4              
+                                       line             3  Colman M81-E Tx430   
+                                       trt              3  H03-11-9 Mp01-001 PDB
+                                       time             3  Day_0 Day_13 Day_3   
+
+                                         Number of Observations Read        78
+                                         Number of Observations Used        76
+
+                               Dependent Variables With Equivalent Missing Value Patterns
+
+                                Pattern       Obs  Dependent Variables
+                               --------  --------  -------------------
+                                      1        76  lesion             
+                                      2        75  brix               
+
+                                                   The GLM Procedure
+                                               Dependent Variable: lesion                        
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   2      50669.4079   25334.7039     19.37    <.0001
+                       Error                  73      95488.0000    1308.0548                    
+                       Corrected Total        75     146157.4079                                 
+
+                                       R-Square  Coeff Var  Root MSE  lesion Mean
+                                       --------  ---------  --------  -----------
+                                       0.346677   126.2607  36.16704     28.64474
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            time             2  50669.40789  25334.70395     19.37    <.0001
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            time             2  50669.40789  25334.70395     19.37    <.0001
+
+                                                   The GLM Procedure
+                                                Dependent Variable: brix                         
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   2      55.5200333   27.7600167      2.21    0.1167
+                       Error                  72     903.0738333   12.5426921                    
+                       Corrected Total        74     958.5938667                                 
+
+                                        R-Square  Coeff Var  Root MSE  brix Mean
+                                        --------  ---------  --------  ---------
+                                        0.057918   29.23371  3.541566   12.11467
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            time             2  55.52003333  27.76001667      2.21    0.1167
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            time             2  55.52003333  27.76001667      2.21    0.1167
+
+                                                  Parameter Estimates                      
+
+                             Parameter         Estimate  Standard Error   t Value  Pr > |t|
+                             -----------  -------------  --------------  --------  --------
+                             Intercept    12.33939394 B      0.61650757     20.01    <.0001
+                             time Day_0   -1.57439394 B      1.00360161     -1.57    0.1211
+                             time Day_13   0.66515152 B      0.97478405      0.68    0.4972
+                             time Day_3    0.00000000 B               .         .         .
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+                                                 Means for Effect: time        
+
+                                         Level         Mean   Std Dev         N
+                                         --------  --------  --------  --------
+                                         Day_0      2.00000   0.00000        21
+                                         Day_13    67.45455  65.21885        22
+                                         Day_3     19.72727  13.87955        33
+
+                                       Levene's Test for Homogeneity of Variance
+
+                                       Statistic    Pr > F
+                                       ---------  --------
+                                          4.8551    0.0105
+

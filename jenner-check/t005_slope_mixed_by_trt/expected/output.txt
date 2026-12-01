@@ -1,0 +1,203 @@
+                                   Sweet Sorghum 3 Regression Analysis - F. thap. Trt                                  1
+                                                                                   10:07 Tuesday, December 1, 2026
+
+                                                  The Mixed Procedure
+                                                   Model Information               
+
+                                     Data Set                              WORK.FT3
+                                     Dependent Variable                      lesion
+                                     Covariance Structure       Variance Components
+                                     Estimation Method                         REML
+                                     Residual Variance Method               Profile
+                                     Fixed Effects SE Method          Kenward-Roger
+                                     Degrees of Freedom Method        Kenward-Roger
+
+                                                Class Level Information        
+
+                                         Class       Levels  Values            
+                                         --------  --------  ------------------
+                                         assay            4  1 2 3 4           
+                                         rep              4  1 2 3 4           
+                                         line             3  Colman M81-E Tx430
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         3
+                                            Columns in X                  7
+                                            Columns in Z                 20
+                                            Subjects                      1
+                                            Max Obs per Subject          27
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            28
+                                       Number of Observations Used            27
+                                       Number of Observations Not Used         1
+
+                                                   Iteration History                 
+
+                                  Iteration  Evaluations  -2 Res Log Like   Criterion
+                                  ---------  -----------  ---------------  ----------
+                                          0            1     227.80289620            
+                                          1            1     226.42260628  0.44822981
+                                          2            1     224.82560110  0.01330867
+                                          3            2     223.97105338  0.00007392
+                                          4            1     223.96285589  0.00000004
+                                          5            1     223.96285136  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates
+
+                                             Cov Parm    Estimate
+                                             ----------  --------
+                                             assay         0.0000
+                                             rep(assay)  204.6191
+                                             Residual    677.9941
+
+                                                     Fit Statistics          
+
+                                           Statistic                    Value
+                                           ------------------------  --------
+                                           -2 Res Log Likelihood     223.9629
+                                           AIC (Smaller is Better)   227.9629
+                                           AICC (Smaller is Better)  228.6295
+                                           BIC (Smaller is Better)   226.7354
+
+                                               Solution for Fixed Effects                                  
+
+             Effect    line      Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+             --------  --------  --------  --------------  --------  --------  --------  --------  --------
+             line      Colman      2.4885         13.1812      20.7      0.19    0.8521  -24.9508   29.9278
+             line      M81-E      -1.6049         18.6325      20.9     -0.09    0.9322  -40.3613   37.1515
+             line      Tx430       7.2803         13.3002      20.7      0.55    0.5900  -20.4000   34.9605
+             dpi                   5.3859          2.5741      20.7      2.09    0.0489    0.0274   10.7444
+             line*dpi  Colman      0.6240          3.1795      21.0      0.20    0.8463   -5.9881    7.2362
+             line*dpi  M81-E       7.5484          3.3343      20.7      2.26    0.0344    0.6088   14.4880
+             line*dpi  Tx430            0               .         .         .         .         .         .
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                    Effect      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    line             3      20.0      0.11    0.9535
+                                    dpi              1      20.4     44.83    <.0001
+                                    line*dpi         2      20.8      3.87    0.0373
+
+                                                       Estimates                              
+
+                          Label         Estimate  Standard Error        DF   t Value  Pr > |t|
+                          ------------  --------  --------------  --------  --------  --------
+                          Colman Slope    6.0099          1.8453      20.2      3.26    0.0039
+                          M81-E Slope    12.9343          2.0046      20.2      6.45    <.0001
+                          Tx430 Slope     5.3859          2.5741      20.7      2.09    0.0489
+
+                                                       Contrasts                           
+
+                            Label                      Num DF    Den DF   F Value    Pr > F
+                            -----------------------  --------  --------  --------  --------
+                            Slope: Colman vs. M81-E         1      20.9      6.21    0.0212
+                            Slope: Colman vs. Tx430         1      21.0      0.04    0.8463
+                            Slope: M81-E vs. Tx430          1      20.7      5.13    0.0344
+                                     Sweet Sorghum 3 Regression Analysis - PDB Trt                                     2
+                                                                                   10:07 Tuesday, December 1, 2026
+
+                                                  The Mixed Procedure
+                                                   Model Information               
+
+                                     Data Set                             WORK.PDB3
+                                     Dependent Variable                      lesion
+                                     Covariance Structure       Variance Components
+                                     Estimation Method                         REML
+                                     Residual Variance Method               Profile
+                                     Fixed Effects SE Method          Kenward-Roger
+                                     Degrees of Freedom Method        Kenward-Roger
+
+                                                Class Level Information        
+
+                                         Class       Levels  Values            
+                                         --------  --------  ------------------
+                                         assay            4  1 2 3 4           
+                                         rep              4  1 2 3 4           
+                                         line             3  Colman M81-E Tx430
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         3
+                                            Columns in X                  7
+                                            Columns in Z                 20
+                                            Subjects                      1
+                                            Max Obs per Subject          26
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            26
+                                       Number of Observations Used            26
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                 
+
+                                  Iteration  Evaluations  -2 Res Log Like   Criterion
+                                  ---------  -----------  ---------------  ----------
+                                          0            1     151.87328555            
+                                          1            2     150.94897380  0.00318552
+                                          2            1     150.70828185  0.00004177
+                                          3            1     150.70511800  0.00000007
+                                          4            1     150.70511306  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates
+
+                                             Cov Parm    Estimate
+                                             ----------  --------
+                                             assay         2.7670
+                                             rep(assay)    9.8619
+                                             Residual     25.6868
+
+                                                     Fit Statistics          
+
+                                           Statistic                    Value
+                                           ------------------------  --------
+                                           -2 Res Log Likelihood     150.7051
+                                           AIC (Smaller is Better)   156.7051
+                                           AICC (Smaller is Better)  158.2051
+                                           BIC (Smaller is Better)   154.8640
+
+                                               Solution for Fixed Effects                                  
+
+             Effect    line      Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+             --------  --------  --------  --------------  --------  --------  --------  --------  --------
+             line      Colman      1.6516          3.4180      11.1      0.48    0.6383   -5.8623    9.1655
+             line      M81-E       4.9290          2.8752       8.6      1.71    0.1223   -1.6241   11.4821
+             line      Tx430       2.0675          3.9426      17.1      0.52    0.6067   -6.2470   10.3821
+             dpi                   0.1588          0.6485      18.8      0.24    0.8092   -1.1994    1.5171
+             line*dpi  Colman      0.9868          0.7485      19.6      1.32    0.2026   -0.5767    2.5503
+             line*dpi  M81-E       0.7601          0.7053      19.7      1.08    0.2942   -0.7124    2.2327
+             line*dpi  Tx430            0               .         .         .         .         .         .
+
+                                             Type 3 Tests of Fixed Effects          
+
+                                    Effect      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    line             3       9.2      0.95    0.4565
+                                    dpi              1      19.2      6.21    0.0220
+                                    line*dpi         2      15.0      0.87    0.4405
+
+                                                       Estimates                              
+
+                          Label         Estimate  Standard Error        DF   t Value  Pr > |t|
+                          ------------  --------  --------------  --------  --------  --------
+                          Colman Slope    1.1456          0.4176      14.7      2.74    0.0153
+                          M81-E Slope     0.9190          0.3268      11.7      2.81    0.0160
+                          Tx430 Slope     0.1588          0.6485      18.8      0.24    0.8092
+
+                                                       Contrasts                           
+
+                            Label                      Num DF    Den DF   F Value    Pr > F
+                            -----------------------  --------  --------  --------  --------
+                            Slope: Colman vs. M81-E         1      10.9      0.20    0.6599
+                            Slope: Colman vs. Tx430         1      19.6      1.74    0.2026
+                            Slope: M81-E vs. Tx430          1      19.7      1.16    0.2942
